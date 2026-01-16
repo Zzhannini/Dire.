@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dire. Seoul</title>
+  <link rel="stylesheet" href="11ls.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div id="loadingBar"></div>
+      <div class="logo">Dire.</div>
+
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul class="menu">
+          <li class="menu-item"><a href="11labb.html">Главная</a></li>
+          
+          <li class="menu-item has-sub">
+            <button class="submenu-btn" data-target="aboutSub" aria-expanded="false">
+              О нас <i class="fa-solid fa-caret-down"></i>
+            </button>
+            <ul id="aboutSub" class="submenu" aria-hidden="true">
+              <li><a href="#mission" class="submenu-link">Миссия</a></li>
+              <li><a href="#team" class="submenu-link">Команда</a></li>
+            </ul>
+          </li>
+
+          <li class="menu-item"><a href="#footer" class="menu-contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <button id="burger" class="burger" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+     <section class="city-hero" style="background-image: url('seoul-hero.jpg');">
+  <div class="hero-overlay">
+    <h1>Сеул</h1>
+    <p>Город контрастов: старинные дворцы и ультрасовременные небоскрёбы.</p>
+  </div>
+</section>
+
+<section class="city-sights info-block">
+  <h2>Что посетить?</h2>
+  <div class="sights-grid">
+    <div class="sight-card">
+      <img src="gyeongbokgung.jpg" alt="Дворец Кёнбоккун">
+      <h3>Дворец Кёнбоккун</h3>
+      <p>Главный королевский дворец с традиционной архитектурой.</p>
+    </div>
+    <div class="sight-card">
+      <img src="n_seoul_tower.jpg" alt="Башня N-Seoul">
+      <h3>Башня N-Seoul</h3>
+      <p>Смотровая башня на горе Намсан с панорамным видом.</p>
+    </div>
+    <div class="sight-card">
+      <img src="insadong.jpg" alt="Инсадон">
+      <h3>Инсадон</h3>
+      <p>Улица с антиквариатом, ремеслами и кафе.</p>
+    </div>
+    <div class="sight-card">
+      <img src="myeongdong.jpg" alt="Мёндон">
+      <h3>Мёндон</h3>
+      <p>Популярный торговый и развлекательный район.</p>
+    </div>
+    <div class="sight-card">
+      <img src="bukchon_hanok.jpg" alt="Букчон Ханок">
+      <h3>Букчон Ханок</h3>
+      <p>Традиционный корейский квартал с историческими домами.</p>
+    </div>
+    <div class="sight-card">
+      <img src="cheonggyecheon.jpg" alt="Река Чхонгечхон">
+      <h3>Река Чхонгечхон</h3>
+      <p>Городской водный канал с прогулочными зонами.</p>
+    </div>
+  </div>
+</section>
+
+<section class="city-food info-block">
+  <h2>Местная кухня</h2>
+  <div class="food-grid">
+    <div class="food-item">
+      <img src="kimchi.jpg" alt="Кимчи">
+      <p>Кимчи – острые ферментированные овощи, национальное блюдо.</p>
+    </div>
+    <div class="food-item">
+      <img src="bibimbap.jpg" alt="Бибимбап">
+      <p>Смешанный рис с овощами, мясом и яйцом.</p>
+    </div>
+    <div class="food-item">
+      <img src="bulgogi.jpg" alt="Бульгоги">
+      <p>Маринованное мясо, жареное на гриле – любимое блюдо корейцев.</p>
+    </div>
+    <div class="food-item">
+      <img src="tteokbokki.jpg" alt="Ттокпокки">
+      <p>Острые рисовые пирожки – популярная уличная еда.</p>
+    </div>
+    <div class="food-item">
+      <img src="jeon.jpg" alt="Чон">
+      <p>Жареные корейские оладьи с овощами или морепродуктами.</p>
+    </div>
+    <div class="food-item">
+      <img src="hotteok.jpg" alt="Хотток">
+      <p>Сладкие жареные пирожки с сахаром и орехами.</p>
+    </div>
+  </div>
+</section>
+
+
+    <section id="mission" class="info-block">
+      <h3>Миссия</h3>
+      <p>Мы хотим, чтобы путешествия стали осознанными и вдохновляющими.</p>
+    </section>
+
+    <section id="team" class="info-block">
+      <h3>Команда</h3>
+      <p>Небольшая команда: авторы, фотографы, локальные гиды и разработчики.</p>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2025 Dire.</p>
+      <p>Email: info@dire.com | Тел: +7 700 000 0000</p>
+    </div>
+  </footer>
+
+  <div class="floating-share">
+    <button id="shareFloatBtn" aria-label="Поделиться">
+      <i class="fa-solid fa-share-nodes"></i>
+    </button>
+    <ul id="shareFloatMenu" class="share-float-menu" aria-hidden="true">
+      <li><a href="https://wa.me/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+      <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> Telegram</a></li>
+      <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+    </ul>
+  </div>
+
+  <div id="citySidebar" class="city-sidebar" aria-hidden="true">
+  <h3>Города</h3>
+  <ul>
+    <li><a href="tokyo.html">Токио</a></li>
+    <li><a href="ny.html">Нью-Йорк</a></li>
+    <li><a href="dubai.html">Дубай</a></li>
+    <li><a href="seoul.html">Сеул</a></li>
+    <li><a href="rome.html">Рим</a></li>
+    <li><a href="Istanbul.html">Стамбул</a></li>
+  </ul>
+</div>
+
+  <script src="11ljs.js"></script>
+</body>
+</html>

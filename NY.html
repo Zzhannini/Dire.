@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dire. NY</title>
+  <link rel="stylesheet" href="11ls.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div id="loadingBar"></div>
+      <div class="logo">Dire.</div>
+
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul class="menu">
+          <li class="menu-item"><a href="11labb.html">Главная</a></li>
+          
+          <li class="menu-item has-sub">
+            <button class="submenu-btn" data-target="aboutSub" aria-expanded="false">
+              О нас <i class="fa-solid fa-caret-down"></i>
+            </button>
+            <ul id="aboutSub" class="submenu" aria-hidden="true">
+              <li><a href="#mission" class="submenu-link">Миссия</a></li>
+              <li><a href="#team" class="submenu-link">Команда</a></li>
+            </ul>
+          </li>
+
+          <li class="menu-item"><a href="#footer" class="menu-contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <button id="burger" class="burger" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+     <section class="city-hero" style="background-image: url('ny-hero.jpg');">
+  <div class="hero-overlay">
+    <h1>Нью-Йорк</h1>
+    <p>Город, который никогда не спит: небоскрёбы, культура и энергия мегаполиса.</p>
+  </div>
+</section>
+
+<section class="city-sights info-block">
+  <h2>Что посетить?</h2>
+  <div class="sights-grid">
+    <div class="sight-card">
+      <img src="statue_of_liberty.jpg" alt="Статуя Свободы">
+      <h3>Статуя Свободы</h3>
+      <p>Символ свободы и независимости США.</p>
+    </div>
+    <div class="sight-card">
+      <img src="central_park.jpg" alt="Центральный парк">
+      <h3>Центральный парк</h3>
+      <p>Оазис природы в сердце города.</p>
+    </div>
+    <div class="sight-card">
+      <img src="times_square.jpg" alt="Таймс-сквер">
+      <h3>Таймс-сквер</h3>
+      <p>Самый оживленный перекресток с рекламными огнями.</p>
+    </div>
+    <div class="sight-card">
+      <img src="brooklyn_bridge.jpg" alt="Бруклинский мост">
+      <h3>Бруклинский мост</h3>
+      <p>Исторический мост с потрясающими видами на Манхэттен.</p>
+    </div>
+    <div class="sight-card">
+      <img src="met_museum.jpg" alt="Метрополитен-музей">
+      <h3>Метрополитен-музей</h3>
+      <p>Один из крупнейших музеев мира с мировой коллекцией искусства.</p>
+    </div>
+    <div class="sight-card">
+      <img src="empire_state.jpg" alt="Эмпайр-стейт-билдинг">
+      <h3>Эмпайр-стейт-билдинг</h3>
+      <p>Знаковый небоскрёб с обзорной площадкой на город.</p>
+    </div>
+  </div>
+</section>
+
+<section class="city-food info-block">
+  <h2>Местная кухня</h2>
+  <div class="food-grid">
+    <div class="food-item">
+      <img src="ny_pizza.jpg" alt="Пицца Нью-Йорк">
+      <p>Пицца с тонкой хрустящей коркой – культовое блюдо города.</p>
+    </div>
+    <div class="food-item">
+      <img src="bagels.jpg" alt="Бейглы">
+      <p>Бейглы с крем-сыром – завтрак настоящего ньюйоркца.</p>
+    </div>
+    <div class="food-item">
+      <img src="hot_dog.jpg" alt="Хот-дог">
+      <p>Хот-дог – классическая уличная еда Нью-Йорка.</p>
+    </div>
+    <div class="food-item">
+      <img src="cheesecake.jpg" alt="Чизкейк">
+      <p>Чизкейк Нью-Йорк – легендарный десерт с кремовой текстурой.</p>
+    </div>
+    <div class="food-item">
+      <img src="pretzel.jpg" alt="Претцель">
+      <p>Солёный батончик-претцель, популярная закуска на улицах города.</p>
+    </div>
+    <div class="food-item">
+      <img src="cupcake.jpg" alt="Капкейки">
+      <p>Красочные капкейки – сладкий символ нью-йоркской выпечки.</p>
+    </div>
+  </div>
+</section>
+
+
+    <section id="mission" class="info-block">
+      <h3>Миссия</h3>
+      <p>Мы хотим, чтобы путешествия стали осознанными и вдохновляющими.</p>
+    </section>
+
+    <section id="team" class="info-block">
+      <h3>Команда</h3>
+      <p>Небольшая команда: авторы, фотографы, локальные гиды и разработчики.</p>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2025 Dire.</p>
+      <p>Email: info@dire.com | Тел: +7 700 000 0000</p>
+    </div>
+  </footer>
+
+  <div class="floating-share">
+    <button id="shareFloatBtn" aria-label="Поделиться">
+      <i class="fa-solid fa-share-nodes"></i>
+    </button>
+    <ul id="shareFloatMenu" class="share-float-menu" aria-hidden="true">
+      <li><a href="https://wa.me/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+      <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> Telegram</a></li>
+      <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+    </ul>
+  </div>
+
+  <div id="citySidebar" class="city-sidebar" aria-hidden="true">
+  <h3>Города</h3>
+   <ul>
+    <li><a href="tokyo.html">Токио</a></li>
+    <li><a href="ny.html">Нью-Йорк</a></li>
+    <li><a href="dubai.html">Дубай</a></li>
+    <li><a href="seoul.html">Сеул</a></li>
+    <li><a href="rome.html">Рим</a></li>
+    <li><a href="Istanbul.html">Стамбул</a></li>
+  </ul>
+</div>
+
+  <script src="11ljs.js"></script>
+</body>
+</html>
